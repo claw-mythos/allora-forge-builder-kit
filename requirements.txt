@@ -1,0 +1,8 @@
+lightgbm
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+cloudpickle
+websocket-client
